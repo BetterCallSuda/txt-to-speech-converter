@@ -1,0 +1,13 @@
+  PDF FILE
+                 ↓
+          Select PDF using GUI
+                 ↓
+            PyPDF2
+                 ↓
+          Extract PDF text
+                 ↓
+              gTTS
+                 ↓
+          Generate MP3
+                 ↓
+          Play audiobook 🔊
